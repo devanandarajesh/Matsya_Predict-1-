@@ -94,19 +94,15 @@ cd
 
 ## Screenshots
 
-![Dashboard](screenshots/dashboard.png)
-[Brief description of the dashboard.]
-
-![Key Feature](screenshots/feature.png)
-[Brief description of the feature.]
+![Dashboard](dashboard.jpeg)
 
 ## Project Demo
 [Demo video link, if available.]
 
 ## Team Contributions
-- Hanna Nasrin CA - 
+- Hanna Nasrin CA - Frontend development and analytics | Website layout and navigation, JavaScript calculations, charts, data entry and CSV upload, demand forecast and what-if simulator. 
 
-- Devananda Rajesh - 
+- Devananda Rajesh - Business research, data and testing | Problem research, seafood business requirements, sample data review, testing, business impact, documentation and presentation. 
 
 ---
 Built at the KLWIC Business Analytics Hackathon.
