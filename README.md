@@ -88,13 +88,12 @@ No packages or build step are needed. You need Git, a modern web browser and an 
 
 bash
 git clone https://github.com/devanandarajesh/Matsya_Predict(1).git
-cd 
-
+cd Matsya_Predict(1)
 ### Run
 
 ## Screenshots
 
-![Dashboard](dashboard.jpeg)
+![Dashboard](Dashboard.jpeg)
 
 ## Project Demo
 [Demo video link, if available.]
